@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>منتجاتنا – شوفانجي</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="site-header"><div class="header-inner">
+  <a class="logo" href="index.html"><img src="img/logo.jpg" alt="شوفانجي"></a>
+  <nav class="main-nav"><ul>
+    <li><a href="index.html">الرئيسية</a></li>
+    <li><a href="shop.html" class="active">منتجاتنا</a></li>
+    <li><a href="about.html">عن شوفانجي</a></li>
+    <li><a href="contact.html">تواصل معنا</a></li>
+  </ul></nav>
+  <div class="header-actions">
+    <a class="cart-btn" href="cart.html"><i class="icn" data-ic="cart"></i><span class="cart-count">0</span></a>
+    <a class="btn header-cta" href="https://wa.me/201090822180">تواصل لطلب الجملة</a>
+    <button class="menu-toggle">☰</button>
+  </div>
+</div></header>
+
+<section class="page-banner"><div class="banner-inner">
+  <h1>منتجاتنا</h1>
+  <div class="breadcrumb"><a href="index.html">الرئيسية</a> ‹ منتجاتنا</div>
+</div></section>
+
+<div class="shop-layout">
+  <aside>
+    <div class="filter-card">
+      <h3>فئات المنتجات</h3>
+      <ul>
+        <li><label><input type="checkbox"> جرانولا</label><span class="n">3 منتجات</span></li>
+        <li><label><input type="checkbox"> واي بروتين</label><span class="n">3 منتجات</span></li>
+        <li><label><input type="checkbox"> شوفان</label><span class="n">3 منتجات</span></li>
+        <li><label><input type="checkbox"> إكسسوارات</label><span class="n">منتجان</span></li>
+      </ul>
+    </div>
+    <div class="filter-card">
+      <h3>السعر</h3>
+      <div class="price-vals"><input value="70" aria-label="القيمة الدنيا"><input value="549" aria-label="القيمة القصوى"></div>
+      <div class="range-track"><div class="range-fill"></div></div>
+    </div>
+    <div class="filter-card">
+      <h3>المخزون</h3>
+      <ul>
+        <li><label><input type="checkbox"> متوفر</label><span class="n">11 منتج</span></li>
+        <li><label><input type="checkbox"> نفد من المخزون</label><span class="n">0</span></li>
+      </ul>
+    </div>
+    <button class="reset-link">اعادة تهيئة</button>
+  </aside>
+
+  <div>
+    <div class="shop-toolbar">
+      <div class="view-modes"><button class="on">3 أعمدة</button><button>قائمة</button></div>
+      <div class="shop-count">11 منتج</div>
+      <div class="sort-box">الترتيب حسب:
+        <select><option>اختر الترتيب</option><option>الأحدث</option><option>السعر من الأقل</option><option>السعر من الأعلى</option><option>الأكثر مبيعاً</option></select>
+      </div>
+    </div>
+    <div class="products-grid" id="shop-grid"></div>
+  </div>
+</div>
+
+<div class="cta-band"><div class="cta-inner">
+  <div><h2>شوفانجي أقرب ليك</h2><p>اطلب دلوقتي وتوصلك لحد باب البيت في أي مكان في مصر</p></div>
+  <a class="btn" href="shop.html">اطلب الآن</a>
+</div></div>
+
+<footer class="site-footer">
+  <div class="footer-grid">
+    <div>
+      <img src="img/logo.jpg" alt="شوفانجي">
+      <p style="margin-top:14px;line-height:2">شوفانجي لتصنيع المكملات الغذائية الطبيعية من الشوفان. صحة وطاقة من غير أي إضافات صناعية.</p>
+    </div>
+    <div>
+      <h4>روابط سريعة</h4>
+      <ul>
+        <li><a href="index.html">الرئيسية</a></li>
+        <li><a href="shop.html">منتجاتنا</a></li>
+        <li><a href="about.html">عن شوفانجي</a></li>
+        <li><a href="contact.html">تواصل معنا</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>تواصل معنا</h4>
+      <ul class="footer-contact">
+        <li><i class="icn" data-ic="phone"></i> <span dir="ltr">01090822180</span></li>
+        <li><i class="icn" data-ic="phone"></i> واتساب: <span dir="ltr">01090822180</span></li>
+        <li><i class="icn" data-ic="mail"></i> <span dir="ltr">shofangy@gmail.com</span></li>
+        <li><i class="icn" data-ic="factory"></i> للتوريد والتعاقد مع الشركات والمصانع على الإيميل</li>
+      </ul>
+    </div>
+  </div>
+  <div class="copyright">© 2026 شوفانجي – جميع الحقوق محفوظة</div>
+</footer>
+
+<a class="wa-float" href="https://wa.me/201090822180"></a>
+
+<script src="app.js"></script>
+<script>renderProducts('#shop-grid', PRODUCTS);</script>
+</body>
+</html>
