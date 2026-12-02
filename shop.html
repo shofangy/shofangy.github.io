@@ -10,12 +10,7 @@
 
 <header class="site-header"><div class="header-inner">
   <a class="logo" href="index.html"><img src="img/logo.jpg" alt="شوفانجي"></a>
-  <nav class="main-nav"><ul>
-    <li><a href="index.html">الرئيسية</a></li>
-    <li><a href="shop.html" class="active">منتجاتنا</a></li>
-    <li><a href="about.html">عن شوفانجي</a></li>
-    <li><a href="contact.html">تواصل معنا</a></li>
-  </ul></nav>
+  <nav class="main-nav"><ul><li><a href="index.html">الرئيسية</a></li><li><a href="index.html#categories">الأقسام</a></li><li><a href="shop.html" class="active">منتجاتنا</a></li><li><a href="about.html">عن شوفانجي</a></li><li><a href="blog.html">أخبار شوفانجي</a></li><li><a href="contact.html">تواصل معنا</a></li></ul></nav>
   <div class="header-actions">
     <a class="cart-btn" href="cart.html"><i class="icn" data-ic="cart"></i><span class="cart-count">0</span></a>
     <a class="btn header-cta" href="https://wa.me/201090822180">تواصل لطلب الجملة</a>
@@ -31,7 +26,7 @@
 <div class="shop-layout">
   <aside>
     <div class="filter-card">
-      <h3>فئات المنتجات</h3>
+      <div class="filter-head"><h3>فئات المنتجات</h3><button class="reset-link">اعادة تهيئة</button></div>
       <ul>
         <li><label><input type="checkbox"> جرانولا</label><span class="n">3 منتجات</span></li>
         <li><label><input type="checkbox"> واي بروتين</label><span class="n">3 منتجات</span></li>
@@ -51,13 +46,15 @@
         <li><label><input type="checkbox"> نفد من المخزون</label><span class="n">0</span></li>
       </ul>
     </div>
-    <button class="reset-link">اعادة تهيئة</button>
+    <div class="filter-card">
+      <h3>طريقة العرض</h3>
+      <ul><li><label><input type="radio" name="v" checked> 3 أعمدة</label></li><li><label><input type="radio" name="v"> قائمة</label></li></ul>
+    </div>
   </aside>
 
   <div>
     <div class="shop-toolbar">
-      <div class="view-modes"><button class="on">3 أعمدة</button><button>قائمة</button></div>
-      <div class="shop-count">11 منتج</div>
+       <div class="shop-count">11 منتج</div>
       <div class="sort-box">الترتيب حسب:
         <select><option>اختر الترتيب</option><option>الأحدث</option><option>السعر من الأقل</option><option>السعر من الأعلى</option><option>الأكثر مبيعاً</option></select>
       </div>
@@ -81,9 +78,18 @@
       <h4>روابط سريعة</h4>
       <ul>
         <li><a href="index.html">الرئيسية</a></li>
+        <li><a href="index.html#categories">الأقسام</a></li>
         <li><a href="shop.html">منتجاتنا</a></li>
-        <li><a href="about.html">عن شوفانجي</a></li>
-        <li><a href="contact.html">تواصل معنا</a></li>
+        <li><a href="blog.html">أخبار شوفانجي</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>الأقسام</h4>
+      <ul>
+        <li><a href="shop.html">جرانولا</a></li>
+        <li><a href="shop.html">واي بروتين</a></li>
+        <li><a href="shop.html">شوفان</a></li>
+        <li><a href="shop.html">إكسسوارات</a></li>
       </ul>
     </div>
     <div>

@@ -37,13 +37,11 @@ function money(n){return n + ' EGP'}
 function productCard(p){
   return `<div class="product-card">
     <a class="product-thumb" href="product.html">
-      <span class="sale-badge">خصم</span>
       <img src="${p.img}" alt="${p.name}" loading="lazy">
     </a>
     <div class="product-body">
-      <div class="product-cat">${p.cat}</div>
       <div class="product-name">${p.name}</div>
-      <div class="product-price"><span class="now">${money(p.price)}</span><span class="was">${money(p.was)}</span></div>
+      <div class="product-price"><span class="now">${money(p.price)}</span></div>
       <button class="btn" onclick="addToCart('${p.id}')"><i class="icn" data-ic="cart"></i> عرض الخيارات</button>
     </div>
   </div>`;
@@ -51,7 +49,7 @@ function productCard(p){
 
 function renderProducts(sel, list){
   const el = document.querySelector(sel);
-  if(el) el.innerHTML = list.map(productCard).join('');
+  if(el){ el.innerHTML = list.map(productCard).join(''); if(typeof hydrateIcons==='function') hydrateIcons(); }
 }
 
 function getCart(){try{return JSON.parse(localStorage.getItem('shofangy_cart')||'[]')}catch(e){return[]}}
