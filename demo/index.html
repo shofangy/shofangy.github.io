@@ -439,7 +439,22 @@ html,body{max-width:100%;overflow-x:hidden}
   .mob-sticky{padding:10px 14px 12px}
 }
 
-.pg[hidden]{display:none!important}</style></head><body data-page="index">
+.pg[hidden]{display:none!important}
+@media (max-width:900px){
+  .hdr .wrap{flex-wrap:wrap;height:auto;padding:10px 14px;row-gap:8px}
+  .hdr .tools{flex:1 1 auto;justify-content:flex-end}
+  .searchbar{display:flex!important;width:100%!important;flex:1 1 100%;order:10}
+  .nav{display:flex!important;flex:1 1 100%;order:9;overflow-x:auto;white-space:nowrap;gap:2px;margin:0}
+  .nav a{padding:7px 10px;font-size:13px}
+  .grid3{grid-template-columns:1fr 1fr!important}
+  .pcard .foot{flex-wrap:wrap;gap:8px}
+  .addbtn{min-width:44px;min-height:44px;font-size:20px}
+  .side{display:none!important}
+  .shop{gap:0}
+  .toolbar{flex-wrap:wrap;gap:8px}
+}
+@media (max-width:480px){ .grid3{grid-template-columns:1fr!important} }
+</style></head><body data-page="index">
 <div id="hdr"></div>
 <section class="pg" id="pg-index" data-page="index" hidden>
 
