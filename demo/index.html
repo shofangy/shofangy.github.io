@@ -1191,9 +1191,11 @@ document.addEventListener('DOMContentLoaded',function(){
     if(q){var kk=q.dataset.k,d=parseInt(q.dataset.d);CART[kk]=(CART[kk]||0)+d;if(CART[kk]<1)delete CART[kk];save();badge();renderCart();return}
     var po=e.target.closest('.pay-opt');
     if(po){document.querySelectorAll('.pay-opt').forEach(function(x){x.classList.remove('on')});po.classList.add('on');
-      var b=document.querySelector('.btn.btn-gold.btn-block'); if(b) b.textContent='تأكيد الطلب — '+po.querySelector('b').textContent; return}
+      var b=document.querySelector('#pg-checkout [data-cartbox] .btn.btn-gold.btn-block'); if(b) b.textContent='تأكيد الطلب — '+po.querySelector('b').textContent; return}
     var cf=e.target.closest('.btn.btn-gold.btn-block');
     if(cf){e.preventDefault();
+      var cur=(location.hash||'#index').slice(1)||'index';
+      if(cur!=='checkout'){location.hash='checkout';return}
       var n=Math.floor(Math.random()*900000+100000);
       var el=document.getElementById('pg-confirm');
       if(el){el.querySelector('.ordernum').textContent='#'+n}
